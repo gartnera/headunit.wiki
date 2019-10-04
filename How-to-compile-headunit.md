@@ -1,6 +1,7 @@
 # Steps to compile current code using ubuntu 16.04 
 
 Install Ubuntu 16.04 as per https://docs.microsoft.com/en-us/windows/wsl/install-win10
+
 Run the following commands
 ```
 cd ~
@@ -11,8 +12,11 @@ git clone --recursive https://github.com/gartnera/headunit.git
 cd ~/headunit/mazda 
 make
 ```
-Go to https://www.howtogeek.com/261383/how-to-access-your-ubuntu-bash-files-in-windows-and-your-windows-system-drive-in-bash/
+Go to the ubuntu directory on your PC as per https://www.howtogeek.com/261383/how-to-access-your-ubuntu-bash-files-in-windows-and-your-windows-system-drive-in-bash/
 
-Copy over the compiled headunit file,headunit.json and headunit-wrapper to installer/config/androidauto/date_persist/dev/bin folder. Copy installer folder to USB and plug it into your car
+Copy over the compiled headunit file,headunit.json and headunit-wrapper to installer/config/androidauto/date_persist/dev/bin folder. 
+
+Copy installer folder to USB and plug it into your car
+
 It should install automatically, restart navigation(nav button+mute) and follow the prompts if it doesn't
 
