@@ -20,7 +20,7 @@ Copy installer folder to USB and plug it into your car
 
 It should install automatically, restart navigation(nav button+mute) and follow the prompts if it doesn't
 
-# Instructions to run wireless android auto on mazda3 with current headunit code
+# Instructions to run wireless android auto on Mazda 3 with current headunit code
 
 Start hotspot on mobile
 
