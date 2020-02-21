@@ -1,4 +1,4 @@
-# Instructions to compile current code using ubuntu 16.04 
+# Instructions to compile current code using ubuntu 16.04 with WSL (windows Subsystem for Linux)
 
 Install Ubuntu 16.04 as per https://docs.microsoft.com/en-us/windows/wsl/install-win10
 
@@ -6,19 +6,21 @@ Run the following commands
 ```
 cd ~
 sudo apt-get update
-sudo apt-get install git adb bluetooth libbluetooth-dev tlp blueman bluemon bluez libsdl2-2.0-0 libsdl2-ttf-2.0-0 libportaudio2 gstreamer1.0-plugins-base-apps gstreamer1.0-plugins-bad gstreamer1.0-libav gstreamer1.0-alsa
-sudo apt-get install libssl-dev libusb-1.0-0-dev libgstreamer1.0-dev libgstreamer-plugins-base1.0-dev libsdl1.2-dev libgtk-3-dev libudev-dev libunwind-dev libsdl2-dev libgstreamer-plugins-bad1.0-dev protobuf-compiler libdbusxx
-git clone --recursive https://github.com/gartnera/headunit.git
+sudo apt-get install -y git zip ibsdl2-2.0-0 libsdl2-ttf-2.0-0 libportaudio2 libpng12-0 gstreamer1.0-plugins-base-apps gstreamer1.0-plugins-bad gstreamer1.0-libav gstreamer1.0-alsa
+git clone --recursive-submodules https://github.com/gartnera/headunit.git
 cd ~/headunit/mazda 
-make
+sudo make clean release
 ```
-Go to the ubuntu directory on your PC as per https://www.howtogeek.com/261383/how-to-access-your-ubuntu-bash-files-in-windows-and-your-windows-system-drive-in-bash/
 
-Copy over the compiled headunit file,headunit.json and headunit-wrapper to installer/config/androidauto/date_persist/dev/bin folder. 
+If you encounter `Errors were encountered while processing: blueman` suring apt-get install then use method from this link:
+https://askubuntu.com/questions/837817/installing-ubuntu-mate-desktop-on-16-04-blueman-configure-issues
+Commenting out `invoke-rc.d dbus reload` was what did the trick for me.
 
-Copy installer folder to USB and plug it into your car
+To open current Ubuntu WSL location in file explorer use command `explorer.exe .`
 
-It should install automatically, restart navigation(nav button+mute) and follow the prompts if it doesn't
+You will find a zip file named something like `AndroidAuto_v1.05-52-g54b38d6.zip`. Copy it over to location of your choice, unzip and copy contents of installer folder to USB stick and plug it into your car.
+
+It should install automatically, restart navigation(nav button+mute) and follow the prompts if it doesn't. It may not inform about installation success. Just give it 10-15 minutes and manually reboot CMI (nav btn + mute for 10s).
 
 # Instructions to run wireless android auto on Mazda 3 with current headunit code
 
