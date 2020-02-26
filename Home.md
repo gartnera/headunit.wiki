@@ -7,12 +7,12 @@ Run the following commands
 cd ~
 sudo apt-get update
 sudo apt-get install -y git zip ibsdl2-2.0-0 libsdl2-ttf-2.0-0 libportaudio2 libpng12-0 gstreamer1.0-plugins-base-apps gstreamer1.0-plugins-bad gstreamer1.0-libav gstreamer1.0-alsa
-git clone --recursive-submodules https://github.com/gartnera/headunit.git
+git clone --recurse-submodules https://github.com/gartnera/headunit.git
 cd ~/headunit/mazda 
 sudo make clean release
 ```
 
-If you encounter `Errors were encountered while processing: blueman` suring apt-get install then use method from this link:
+If you encounter `Errors were encountered while processing: blueman` during apt-get install then use method from this link:
 https://askubuntu.com/questions/837817/installing-ubuntu-mate-desktop-on-16-04-blueman-configure-issues
 Commenting out `invoke-rc.d dbus reload` was what did the trick for me.
 
