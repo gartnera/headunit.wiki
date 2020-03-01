@@ -6,7 +6,7 @@ Run the following commands
 ```
 cd ~
 sudo apt-get update
-sudo apt-get install -y git zip ibsdl2-2.0-0 libsdl2-ttf-2.0-0 libportaudio2 libpng12-0 gstreamer1.0-plugins-base-apps gstreamer1.0-plugins-bad gstreamer1.0-libav gstreamer1.0-alsa
+sudo apt-get install -y git zip libsdl2-2.0-0 libsdl2-ttf-2.0-0 libportaudio2 libpng12-0 gstreamer1.0-plugins-base-apps gstreamer1.0-plugins-bad gstreamer1.0-libav gstreamer1.0-alsa
 git clone --recurse-submodules https://github.com/gartnera/headunit.git
 cd ~/headunit/mazda 
 sudo make clean release
